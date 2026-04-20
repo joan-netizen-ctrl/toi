@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sylvia</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <header>
+        <h2 style="font-family: edwardian script itc;">Happy Birthday Sylvia!!🎂</h2>
+        <nav class="navigation">
+            <ul class="nav">
+                <li><a href="home.html" class="link">Home</a></li>
+                <li><a href="wish.html" class="link">Birthday wish</a></li>
+                <li><a href="make.html" class="link">Cake</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="section">
+        <h1 align="center" style="font-family: 'Times New Roman', Times, serif;">Happy Birthday Sylvia💞</h1>
+       <p>Stepping into 21 with style,power and purpose.</p><br>
+        <a href="wish.html"  class="button"> surprise🎁</a>
+    </section>
+     <section class="section">
+        <h1 align="center" style="font-family: edwardian script itc;">Happy Birthday Sylvia💞</h1>
+        <p class="p"> <em>Happy Birthday to my amazing cousin! 🎉,</em> on this radiant day that celebrates you,Cheers to another year of you being awesome!🥂. May this year un.May this birthday be the opening chapter of a year filled with wonder, success, and dreams that unfold like petals in the sun.<em> Happy Birthday Sylvia!!💞</em></p>
+        <pre>
+            To more
+                         life 💫       
+        </pre>
+    </section>      
+
+    <section class="section" id="surprise">
+        <div class="cake-card">
+            <h2>Make a Wish!!🎂</h2>
+            <div id="cake-container" style="cursor: pointer;">
+                <div id="flame"></div>
+                <div class="cake-body"></div> <br>
+                <button id="wish-text" class="button">Click to blow it out!</button>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.getElementById('cake-container').addEventListener('click', function() {
+        const flame = document.getElementById('flame');
+        const text = document.getElementById('wish-text');
+        flame.style.opacity = '0';
+        text.innerText = "✨ Wish granted!  ✨";
+        text.style.color = "#D4AF37";
+    });
+    </script>
+</body>
+</html>

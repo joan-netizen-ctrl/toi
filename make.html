@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sylvia</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+     <header>
+        <h2 style="font-family: edwardian script itc;">Happy Birthday Sylvia!!🎂</h2>
+        <nav class="navigation">
+            <ul class="nav">
+                <li><a href="home.html" class="link">Home</a></li>
+                <li><a href="wish.html" class="link">Birthday wish</a></li>
+                <li><a href="make.html" class="link">Cake</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="surprise" color:  #ffd1e8; padding: 4px 4px;" class="section">
+    <h2 align="center">Make a Wish!!🎂</h2>
+    <div id="cake-container" style="cursor: pointer; display: inline-block; display: inline;">
+        <div id="flame" style="width: 15px; height: 40px; background:#f7e7ce; border-radius: 50%; margin: 0 auto; transition: opacity 0.5s;"></div>
+        <div style="width: 135px; height: 90px; background: linear-gradient(0deg,#ffd1e8,#740050,#ffd1e8,#740050); margin: 1px auto; border-radius: 10px;"></div><br>
+        <button id="wish-text" class="button">Click to blow it out!</button>
+    </div>
+</section>
+
+<script>
+    document.getElementById('cake-container').addEventListener('click', function() {
+        const flame = document.getElementById('flame');
+        const text = document.getElementById('wish-text');
+        flame.style.opacity = '0';
+        text.innerText = "✨ Wish granted!  ✨";
+        text.style.color = "#D4AF37";
+    });
+</script>
+         
+    
+</body>
+</html>

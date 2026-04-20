@@ -1,0 +1,81 @@
+body {
+    background-color: #92b775;
+    color: #f7e7ce;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #f7e7ce;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #102c26;
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.nav {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav .link {
+    text-decoration: none;
+    color: #102c26;
+    font-weight: bold;
+}
+
+.button {
+    background-color: #102c26;
+    color: #f7e7ce;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    text-decoration: none;
+}
+.section{
+    padding:100px 10%;
+    text-align:center;
+}
+.p{
+        background-color:#f7e7ce ;
+          color:#102c26;
+          font-family:Georgia;  
+          padding: 50px;
+          
+}
+.cake-card {
+    background-color: #f7e7ce;
+    color: #102c26;
+    padding: 30px;
+    border-radius: 15px;
+    width: 300px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#flame {
+    width: 15px;
+    height: 40px;
+    background: #f79b07;
+    border-radius: 50%;
+    margin: 0 auto;
+    transition: opacity 0.5s;
+}
+
+.cake-body {
+    width: 135px;
+    height: 90px;
+    background: linear-gradient(0deg, #ffd1e8, #740050, #ffd1e8, #740050);
+    margin: 1px auto;
+    border-radius: 10px;
+}
